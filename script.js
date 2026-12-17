@@ -1,4 +1,3 @@
-
 "use strict";
 
 // Seleciona todas as páginas do portfólio
